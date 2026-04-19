@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-main: #020617;
+  --text-main: #e2e8f0;
+}
+
+@layer base {
+  * {
+    @apply border-slate-800;
+  }
+
+  html {
+    font-family: 'Manrope', system-ui, sans-serif;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background: var(--bg-main);
+    color: var(--text-main);
+  }
+
+  body {
+    min-height: 100vh;
+    margin: 0;
+    background: var(--bg-main);
+    color: var(--text-main);
+    transition: background 0.4s ease;
+  }
+
+  #root {
+    min-height: 100vh;
+  }
+}
+
+@layer utilities {
+  .font-heading {
+    font-family: 'Sora', system-ui, sans-serif;
+  }
+
+  [class*='text-cyan-'],
+  [class*='text-emerald-'],
+  [class*='text-rose-'] {
+    color: rgb(241 245 249) !important;
+  }
+
+  [class*='border-cyan-'],
+  [class*='border-emerald-'],
+  [class*='border-rose-'] {
+    border-color: rgba(255, 255, 255, 0.28) !important;
+  }
+
+  [class*='bg-cyan-'],
+  [class*='bg-emerald-'],
+  [class*='bg-rose-'] {
+    background-color: rgba(255, 255, 255, 0.1) !important;
+  }
+
+  .toc-range {
+    background: rgba(148, 163, 184, 0.35);
+  }
+
+  .toc-range::-webkit-slider-runnable-track {
+    height: 8px;
+    border-radius: 9999px;
+    background: rgba(148, 163, 184, 0.35);
+  }
+
+  .toc-range::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    height: 16px;
+    width: 16px;
+    border-radius: 9999px;
+    margin-top: -4px;
+    border: 2px solid rgba(2, 6, 23, 0.9);
+    background: rgb(248, 250, 252);
+    box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.2);
+  }
+
+  .toc-range::-moz-range-track {
+    height: 8px;
+    border: none;
+    border-radius: 9999px;
+    background: rgba(148, 163, 184, 0.35);
+  }
+
+  .toc-range::-moz-range-thumb {
+    height: 16px;
+    width: 16px;
+    border: 2px solid rgba(2, 6, 23, 0.9);
+    border-radius: 9999px;
+    background: rgb(248, 250, 252);
+    box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.2);
+  }
+}
