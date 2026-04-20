@@ -1,73 +1,72 @@
-# React + TypeScript + Vite
+# AutomataX
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+AutomataX is an interactive Theory of Computation simulator designed to make formal machines easier to understand through visual execution and step-by-step traces.
 
-Currently, two official plugins are available:
+The platform lets you build and run deterministic finite automata (DFA), nondeterministic finite automata (NFA), pushdown automata (PDA), and Turing machines (TM) in one place.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Project Description
 
-## React Compiler
+Theory of Computation can feel abstract on paper. AutomataX brings it to life by turning machine definitions into interactive simulations. You can model transitions, run input strings, inspect execution traces, and observe how acceptance decisions are produced.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The goal is to make the mechanics of computation visible for students, self-learners, and anyone exploring automata and formal languages.
 
-## Expanding the ESLint configuration
+## Core Features
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- Visual graph-based machine modeling
+- Input simulation with execution playback controls
+- Trace panels showing machine behavior over time
+- Built-in examples for quick experimentation
+- Dedicated modules for DFA, NFA, PDA, and TM
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Modules
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+- DFA Simulator: Deterministic execution with acceptance checks, minimization insights, and unreachable-state analysis.
+- NFA Simulator: Nondeterministic state-set simulation with epsilon-closure behavior and DFA comparison.
+- PDA Simulator: Stack-aware computation with configuration tracking and rule-based transitions.
+- Turing Machine Simulator: Tape, head movement, symbol rewriting, and halting-state visualization.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## Tech Stack
+
+- React + TypeScript
+- Vite
+- Tailwind CSS
+- Framer Motion
+- React Flow (@xyflow/react) + Dagre
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js 18+
+- npm 9+
+
+### Install
+
+```bash
+npm install
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+### Run Development Server
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm run dev
 ```
+
+### Build for Production
+
+```bash
+npm run build
+```
+
+### Preview Production Build
+
+```bash
+npm run preview
+```
+
+## Available Scripts
+
+- npm run dev: Start local development server
+- npm run build: Type-check and create production bundle
+- npm run lint: Run ESLint
+- npm run preview: Preview production build locally

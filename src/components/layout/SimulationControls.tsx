@@ -1,4 +1,4 @@
-import { Play, RotateCcw, SkipForward, WandSparkles } from 'lucide-react'
+import { Play, RotateCcw, WandSparkles } from 'lucide-react'
 import { Button } from '../ui/button'
 import { Slider } from '../ui/slider'
 
@@ -7,7 +7,6 @@ interface SimulationControlsProps {
   speed: number
   onSpeedChange: (value: number) => void
   onSimulate: () => void
-  onStep?: () => void
   onReset: () => void
   onLoadExample?: () => void
 }
@@ -17,7 +16,6 @@ export function SimulationControls({
   speed,
   onSpeedChange,
   onSimulate,
-  onStep,
   onReset,
   onLoadExample,
 }: SimulationControlsProps) {
@@ -32,15 +30,6 @@ export function SimulationControls({
           <RotateCcw className="mr-2 h-4 w-4" />
           Reset
         </Button>
-
-        {onStep ? (
-          <Button variant="secondary" onClick={onStep}>
-            <SkipForward className="mr-2 h-4 w-4" />
-            Step
-          </Button>
-        ) : (
-          <div />
-        )}
 
         {onLoadExample ? (
           <Button variant="ghost" onClick={onLoadExample}>

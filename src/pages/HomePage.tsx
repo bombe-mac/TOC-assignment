@@ -70,10 +70,10 @@ export function HomePage() {
           className="px-6 py-10 text-center"
         >
           <h1 className="font-heading text-4xl font-semibold tracking-tight text-slate-50 md:text-6xl">
-            Universal Automata Simulator
+            AutomataX
           </h1>
           <p className="mx-auto mt-4 max-w-3xl text-base text-slate-300 md:text-lg">
-            A premium interactive workspace to model formal machines, execute simulations, and inspect computational behavior with precision.
+            Theory of Computation can feel abstract on paper. AutomataX brings it to life. Build and simulate DFAs and NFAs to understand language recognition, experiment with PDAs to see how a stack unlocks context-free power, and run Turing Machines to witness the most powerful model of computation in action. Whether you're a student or a curious mind, AutomataX makes the invisible mechanics of computation visible.
           </p>
         </motion.section>
 

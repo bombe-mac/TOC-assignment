@@ -392,7 +392,6 @@ export function TmModule() {
             speed={playback.speed}
             onSpeedChange={playback.setSpeed}
             onSimulate={simulate}
-            onStep={playback.stepForward}
             onReset={() => {
               playback.reset()
               setResult(null)

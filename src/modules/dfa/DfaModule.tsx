@@ -308,7 +308,6 @@ export function DfaModule() {
             speed={playback.speed}
             onSpeedChange={playback.setSpeed}
             onSimulate={simulate}
-            onStep={playback.stepForward}
             onReset={reset}
             onLoadExample={loadExample}
           />
